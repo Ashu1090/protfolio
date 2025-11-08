@@ -88,14 +88,14 @@ const Projects = () => {
                 </div>
                 <div className="d-flex gap-3">
                   <a
-                    href="#"
+                    href="https://github.com/Ashu1090"
                     className="text-decoration-none fw-medium"
                     style={{ color: '#6366f1' }}
                   >
                     Live Demo <i className="bi bi-arrow-right"></i>
                   </a>
                   <a
-                    href="#"
+                    href="https://github.com/Ashu1090"
                     className="text-decoration-none fw-medium text-muted"
                   >
                     View Code <i className="bi bi-arrow-right"></i>
